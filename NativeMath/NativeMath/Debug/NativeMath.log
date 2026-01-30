@@ -1,0 +1,2 @@
+﻿  NativeMath.cpp
+C:\Users\user\Desktop\Домашки\Системное программирование\NativeMath\NativeMath\NativeMath.cpp(1,10): error C1083: Не удается открыть файл предкомпилированный заголовок: Debug\NativeMath.pch: No such file or directory,

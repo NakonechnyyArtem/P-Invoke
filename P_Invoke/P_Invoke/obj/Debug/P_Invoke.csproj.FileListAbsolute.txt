@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\Домашки\Системное программирование\P_Invoke\P_Invoke\obj\Debug\P_Invoke.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Домашки\Системное программирование\P_Invoke\P_Invoke\obj\Debug\P_Invoke.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Домашки\Системное программирование\P_Invoke\P_Invoke\bin\Debug\P_Invoke.exe.config
+C:\Users\user\Desktop\Домашки\Системное программирование\P_Invoke\P_Invoke\bin\Debug\P_Invoke.exe
+C:\Users\user\Desktop\Домашки\Системное программирование\P_Invoke\P_Invoke\bin\Debug\P_Invoke.pdb
+C:\Users\user\Desktop\Домашки\Системное программирование\P_Invoke\P_Invoke\obj\Debug\P_Invoke.exe
+C:\Users\user\Desktop\Домашки\Системное программирование\P_Invoke\P_Invoke\obj\Debug\P_Invoke.pdb
